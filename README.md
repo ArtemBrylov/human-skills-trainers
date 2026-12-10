@@ -14,7 +14,7 @@ The ZIP files are rebuilt automatically on every push to `main` and published in
 
 ## Install
 
-### Claude ("claude.ai" web site or the desktop app)
+### Claude (claude.ai website or desktop app)
 
 1. Download the skill's ZIP from the table above. Don't unzip it.
 2. Make sure code execution is on: **Settings → Capabilities → Code execution and file creation**. Skills need it.
@@ -41,6 +41,17 @@ To use it in one project only, copy it into that project's `.claude/skills/` fol
 1. Download the skill's ZIP from the table above. Don't unzip it.
 2. Open your profile menu → **Skills** (in some versions: **Plugins → Skills**).
 3. Click **New skill → Upload from your computer** and choose the ZIP.
+4. Open a new chat and mention the skill by name, followed by your request:
+
+   ```
+   @<skill-name> <your request or question>
+   ```
+
+   For example:
+
+   ```
+   @concretization-trainer I want to figure out how to finish the projects I've started
+   ```
 
 Skills may not be available on every ChatGPT plan yet. If you don't see **Skills**, use a Project instead:
 
