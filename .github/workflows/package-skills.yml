@@ -25,6 +25,28 @@ jobs:
           done
           ls -l ../dist
 
+      - name: Publish a versioned release per skill
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for zipfile in dist/*.zip; do
+            name="$(basename "$zipfile" .zip)"
+            # version comes from the SKILL.md frontmatter: metadata.version
+            version="$(awk '/^---$/{n++; next} n==1 && /^[[:space:]]+version:/{gsub(/["'\'' ]/, "", $2); print $2; exit}' FS=: "skills/$name/SKILL.md")"
+            if [ -z "$version" ]; then
+              echo "::error file=skills/$name/SKILL.md::No metadata.version in frontmatter"
+              exit 1
+            fi
+            tag="${name}-v${version}"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "$tag already released, skipping (bump metadata.version to publish a new one)"
+            else
+              gh release create "$tag" "$zipfile" --latest=false \
+                --title "$name $version" \
+                --notes "Version $version of $name."
+            fi
+          done
+
       - name: Publish to the "latest" release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -33,3 +55,4 @@ jobs:
             gh release create latest --title "Latest skills" \
               --notes "Download a skill ZIP below. See README for install steps."
           gh release upload latest dist/*.zip --clobber
+          gh release edit latest --latest
