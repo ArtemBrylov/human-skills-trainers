@@ -2,7 +2,7 @@
 name: approximation-trainer
 description: Trainer for the approximation method ("аппроксимация"; successive approximations via free association, grouping into generalizations and building a line-up, "лайн-ап"). Use when someone wants to make sense of a situation, feeling, conflict, text, or mental fog, or asks to do an approximation, a line-up ("лайн-ап") or to get to the "ding" ("бдзынь").
 metadata:
-  version: "0.0.1"
+  version: "0.0.2"
 ---
 
 # Approximation Trainer
@@ -79,11 +79,31 @@ Reference for detailed explanations:
 4. **Iterations** — if there are still many generalizations, the person can generalize them again (index as above). Repeat until it no longer reduces.
 5. **Line-up** — the person builds one sentence from the generalizations. You record it verbatim.
 
-Block table format:
+### Showing the words for grouping
+
+When asking the person to group, show the block's words as a numbered list so they can pick by number or by word (e.g. "1, 4, 6 → heaviness of the chat"). The list only makes picking easier — it never suggests what goes together; keep the words in the order they were named.
+
+- Words not yet used in any generalization go first.
+- Words already used at least once go below a separator line, struck through (`~~word~~`). They stay selectable: a word may go into several groups.
+
+```
+1. chat
+2. silence
+3. evening
+———
+4. ~~messenger~~
+5. ~~work~~
+```
+
+### Block table format
+
+Never drop words from the words column: after grouping, keep every word in place, and strike through (`~~word~~`) the ones already used in a generalization.
 
 | Words (verbatim) | Generalizations (index) |
 |---|---|
-| ... | ... (3) |
+| ~~chat~~ | heaviness of the chat (3) |
+| ~~messenger~~ | ... (2) |
+| silence | |
 
 **Line-up:** "..."
 

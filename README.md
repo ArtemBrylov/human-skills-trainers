@@ -9,7 +9,7 @@ Each trainer is an [Agent Skill](https://agentskills.io): a folder with a `SKILL
 | Skill | What it trains | Version | Download |
 |---|---|---|---|
 | [concretization-trainer](skills/concretization-trainer/SKILL.md) | Turning a big, vague topic into something concrete you can work with | 0.0.1 | [concretization-trainer.zip](https://github.com/ArtemBrylov/human-skills-trainers/releases/download/latest/concretization-trainer.zip) |
-| [approximation-trainer](skills/approximation-trainer/SKILL.md) | Making sense of a situation, feeling or text through successive approximations: free associations, your own generalizations, a line-up | 0.0.1 | [approximation-trainer.zip](https://github.com/ArtemBrylov/human-skills-trainers/releases/download/latest/approximation-trainer.zip) |
+| [approximation-trainer](skills/approximation-trainer/SKILL.md) | Making sense of a situation, feeling or text through successive approximations: free associations, your own generalizations, a line-up | 0.0.2 | [approximation-trainer.zip](https://github.com/ArtemBrylov/human-skills-trainers/releases/download/latest/approximation-trainer.zip) |
 
 The ZIP files are rebuilt automatically on every push to `main` and published in the [latest release](https://github.com/ArtemBrylov/human-skills-trainers/releases/tag/latest).
 
