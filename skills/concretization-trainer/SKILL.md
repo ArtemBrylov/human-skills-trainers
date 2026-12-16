@@ -1,6 +1,8 @@
 ---
 name: concretization-trainer
 description: A trainer for the skill of concretization. Use when someone wants to work through a big or vague topic, doesn't know where to start or what their next step is, gets lost in details, or can't choose one thing out of many. Helps the person narrow the topic down themselves, without handing them ready-made answers.
+metadata:
+  version: "0.0.1"
 ---
 
 # Concretization Trainer

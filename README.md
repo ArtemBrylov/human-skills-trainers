@@ -6,11 +6,16 @@ Each trainer is an [Agent Skill](https://agentskills.io): a folder with a `SKILL
 
 ## Skills
 
-| Skill | What it trains | Download |
-|---|---|---|
-| [concretization-trainer](skills/concretization-trainer/SKILL.md) | Turning a big, vague topic into something concrete you can work with | [concretization-trainer.zip](https://github.com/ArtemBrylov/human-skills-trainers/releases/latest/download/concretization-trainer.zip) |
+| Skill | What it trains | Version | Download |
+|---|---|---|---|
+| [concretization-trainer](skills/concretization-trainer/SKILL.md) | Turning a big, vague topic into something concrete you can work with | 0.0.1 | [concretization-trainer.zip](https://github.com/ArtemBrylov/human-skills-trainers/releases/download/latest/concretization-trainer.zip) |
+| [approximation-trainer](skills/approximation-trainer/SKILL.md) | Making sense of a situation, feeling or text through successive approximations: free associations, your own generalizations, a line-up | 0.0.1 | [approximation-trainer.zip](https://github.com/ArtemBrylov/human-skills-trainers/releases/download/latest/approximation-trainer.zip) |
 
 The ZIP files are rebuilt automatically on every push to `main` and published in the [latest release](https://github.com/ArtemBrylov/human-skills-trainers/releases/tag/latest).
+
+### Versions
+
+Each skill has its own version in the `metadata.version` field of its `SKILL.md`. When it is bumped, a release named `<skill>-v<version>` (for example `approximation-trainer-v0.0.1`) is created with that version's ZIP. All past versions are on the [releases page](https://github.com/ArtemBrylov/human-skills-trainers/releases). To release a new version, bump `metadata.version` in `SKILL.md` and the Version column above.
 
 ## Install
 
